@@ -33,6 +33,14 @@ const projects = [
     url: 'https://carta-lemon-seven.vercel.app/',
     accent: 'bg-coral',
   },
+   {
+    name: 'Web para Peluqueria',
+    description:
+    'Pagina Web para sacar turno de peluqueria y consultar servicios',
+    tags: ['HTML'],
+    url: 'https://peluqueria-web-red.vercel.app/',
+    accent: 'bg-coral',
+  },
 ]
 
 export default function Projects() {
