@@ -39,7 +39,7 @@ const projects = [
     'Pagina Web para sacar turno de peluqueria y consultar servicios',
     tags: ['HTML'],
     url: 'https://peluqueria-web-red.vercel.app/',
-    accent: 'bg-coral',
+    accent: 'bg-ink',
   },
 ]
 
